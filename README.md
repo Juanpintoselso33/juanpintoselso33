@@ -21,7 +21,7 @@ Models that run on election night and update as official results come in.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://juanpintoselso33.github.io/espana-2026-proyeccion/"><img src="assets/espana.png" alt="Spain 2026 live projection"/></a><br/>
+      <a href="https://juanpintoselso33.github.io/espana-2026-proyeccion/?lang=en"><img src="assets/espana.png" alt="Spain 2026 live projection"/></a><br/>
       <b><a href="https://github.com/Juanpintoselso33/espana-2026-proyeccion">Spain 2026 general election</a></b><br/>
       Municipality-level ecological regression (NNLS), bootstrap and d'Hondt in 52 constituencies.
     </td>
