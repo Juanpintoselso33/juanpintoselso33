@@ -51,7 +51,6 @@ Models that run on election night and update as official results come in.
 |---|---|---|
 | [Uruguay Electoral Map](https://github.com/Juanpintoselso33/uruguay-electoral-map) · [live](https://uruguay-electoral-map.vercel.app) | 19 departments + national view, 14 elections (2014–2025) down to circuit level, list-by-list results | Vue, TypeScript, GeoJSON |
 | [Bayesian ecological inference, Uruguay 2024](https://github.com/Juanpintoselso33/ecological-inference-uruguay-2024) | Vote transfers between the 2024 rounds: King's EI in PyMC over 7,271 circuits, with sensitivity analysis | Python, PyMC |
-| [CiGob economic and political monitor](https://github.com/Juanpintoselso33/cigob-informe-coyuntura) · [live](https://monitor.cigob.org/) | Daily data pipeline, composite indices and public report site | Python, GitHub Actions, Astro |
 | [Uruguay 2025 departmental elections](https://github.com/Juanpintoselso33/departamentales-2025) | Real-time processing of Electoral Court data on election night | Python |
 
 ## Published work
