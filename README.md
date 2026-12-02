@@ -26,19 +26,19 @@ Models that run on election night and update as official results come in.
       Municipality-level ecological regression (NNLS), bootstrap and d'Hondt in 52 constituencies.
     </td>
     <td width="50%" valign="top">
-      <a href="https://juanpintoselso33.github.io/midterms-2026-proyeccion/"><img src="assets/midterms.png" alt="US midterms 2026 live projection"/></a><br/>
+      <a href="https://juanpintoselso33.github.io/midterms-2026-proyeccion/?lang=en"><img src="assets/midterms.png" alt="US midterms 2026 live projection"/></a><br/>
       <b><a href="https://github.com/Juanpintoselso33/midterms-2026-proyeccion">US midterms 2026</a></b><br/>
       Senate, House and governors in 50 states: hierarchical logit with correlated national/state errors.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://juanpintoselso33.github.io/brasil-2026-proyeccion/"><img src="assets/brasil.png" alt="Brazil 2026 runoff live projection"/></a><br/>
+      <a href="https://juanpintoselso33.github.io/brasil-2026-proyeccion/?lang=en"><img src="assets/brasil.png" alt="Brazil 2026 runoff live projection"/></a><br/>
       <b><a href="https://github.com/Juanpintoselso33/brasil-2026-proyeccion">Brazil 2026 presidential runoff</a></b><br/>
       Projected shares, win probability and municipality map, updated from the official count.
     </td>
     <td width="50%" valign="top">
-      <a href="https://bps-2026-proyeccion.vercel.app"><img src="assets/bps.png" alt="Uruguay BPS 2026 live projection"/></a><br/>
+      <a href="https://bps-2026-proyeccion.vercel.app/?lang=en"><img src="assets/bps.png" alt="Uruguay BPS 2026 live projection"/></a><br/>
       <b><a href="https://github.com/Juanpintoselso33/bps-2026-proyeccion">Uruguay BPS 2026</a></b><br/>
       Stratified ratio estimator (quick count) by department, with cluster-sampling uncertainty.
     </td>
