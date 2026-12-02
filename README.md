@@ -1,219 +1,74 @@
-# Juan Ignacio Pintos Elso
+# Hi, I'm Juan Ignacio Pintos Elso
 
-**Software Developer & Data Engineer** · Buenos Aires, Argentina · Open to remote roles
+**Software Engineer & Data Scientist** · Buenos Aires, Argentina · Open to remote roles
 
----
+I build data pipelines, statistical models and the products on top of them: live election projections, composite indices, survey analysis and cloud document-processing systems. Background in applied economics and political science, so I care about what the numbers actually mean.
 
-<!-- ===== ABOUT ME ===== -->
-## :man_technologist: About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-ignacio-pintos-elso)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:juanpintoselso33@gmail.com)
 
-- Building **serverless cloud infrastructure and AI-powered document processing** for a US law firm (AWS CDK, TypeScript, Pinecone, PostgreSQL Aurora)
-- Background in **applied economics + political science** — I build data-intensive products with a sharp eye for what the numbers actually mean
-- Specialization in Applied Economics, UBA (10/10) · B.A. Political Science, UDELAR ([published thesis](https://colibri.udelar.edu.uy/jspui/handle/20.500.12008/43989)) · Master's thesis in progress
-- Most at home at the intersection of **backend systems, data pipelines, and cloud architecture**
+## Now
 
-<br/>
+- **Software Developer @ Samu Legal Technology:** serverless document-processing and semantic-search platform for a US law firm (AWS, TypeScript, RAG).
+- **Data Scientist & Data Engineer @ [Fundación CiGob](https://monitor.cigob.org/):** daily pipeline of 40+ official-data collectors, composite indices with Monte Carlo robustness and a weighted poll aggregator.
+- **Data partner @ El Observador (Uruguay):** surveys, census microdata and interactive widgets behind 19 published stories.
+- **Master's thesis (UBA):** causal impact of Uruguay's SUCIVE vehicle-tax coordination (DiD + event study, 19 departments, 1990–2023).
 
-<!-- ===== CURRENTLY WORKING ON ===== -->
-## :rocket: What I'm Working On
+## Live dashboards
 
-- **Software Developer @ Samu Legal Technology** — Serverless legal document platform for a US law firm: AWS CDK, Step Functions, Lambda, OCR, Pinecone vector search, PostgreSQL Aurora, Refine + Cognito
-- **Data Scientist & Data Engineer @ [Fundación CiGob](https://informe.cigob.org/)** — Daily pipeline with 40+ collectors of official data, composite indices (OECD/JRC) with Monte Carlo robustness, weighted poll aggregator
-- **Data partner @ El Observador (Uruguay)** — Surveys, census microdata and interactive widgets behind 19 published stories (2025–2026)
-- **Master's Thesis (UBA)** — Causal impact of Uruguay's SUCIVE vehicle tax coordination using DiD + Event Study across 19 departments (1990–2023)
+Models that run on election night and update as official results come in.
 
-<br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://juanpintoselso33.github.io/espana-2026-proyeccion/"><img src="assets/espana.png" alt="Spain 2026 live projection"/></a><br/>
+      <b><a href="https://github.com/Juanpintoselso33/espana-2026-proyeccion">Spain 2026 general election</a></b><br/>
+      Municipality-level ecological regression (NNLS), bootstrap and d'Hondt in 52 constituencies.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://juanpintoselso33.github.io/midterms-2026-proyeccion/"><img src="assets/midterms.png" alt="US midterms 2026 live projection"/></a><br/>
+      <b><a href="https://github.com/Juanpintoselso33/midterms-2026-proyeccion">US midterms 2026</a></b><br/>
+      Senate, House and governors in 50 states: hierarchical logit with correlated national/state errors.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://juanpintoselso33.github.io/brasil-2026-proyeccion/"><img src="assets/brasil.png" alt="Brazil 2026 runoff live projection"/></a><br/>
+      <b><a href="https://github.com/Juanpintoselso33/brasil-2026-proyeccion">Brazil 2026 presidential runoff</a></b><br/>
+      Projected shares, win probability and municipality map, updated from the official count.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bps-2026-proyeccion.vercel.app"><img src="assets/bps.png" alt="Uruguay BPS 2026 live projection"/></a><br/>
+      <b><a href="https://github.com/Juanpintoselso33/bps-2026-proyeccion">Uruguay BPS 2026</a></b><br/>
+      Stratified ratio estimator (quick count) by department, with cluster-sampling uncertainty.
+    </td>
+  </tr>
+</table>
 
-<!-- ===== EXPERIENCE ===== -->
-## :briefcase: Experience
+## Featured projects
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| [Uruguay Electoral Map](https://github.com/Juanpintoselso33/uruguay-electoral-map) · [live](https://uruguay-electoral-map.vercel.app) | 19 departments + national view, 14 elections (2014–2025) down to circuit level, list-by-list results | Vue, TypeScript, GeoJSON |
+| [Bayesian ecological inference, Uruguay 2024](https://github.com/Juanpintoselso33/ecological-inference-uruguay-2024) | Vote transfers between the 2024 rounds: King's EI in PyMC over 7,271 circuits, with sensitivity analysis | Python, PyMC |
+| [CiGob economic and political monitor](https://github.com/Juanpintoselso33/cigob-informe-coyuntura) · [live](https://monitor.cigob.org/) | Daily data pipeline, composite indices and public report site | Python, GitHub Actions, Astro |
+| [Uruguay 2025 departmental elections](https://github.com/Juanpintoselso33/departamentales-2025) | Real-time processing of Electoral Court data on election night | Python |
 
-### :cloud: Samu Legal Technology · Software Developer
-**Jan 2026 – Present · Remote**
+## Published work
 
-Building cloud infrastructure for a US law firm — enabling intelligent search across legal documents previously unstructured and unsearchable.
+- **Thesis:** B.A. in Political Science, UDELAR ([published](https://colibri.udelar.edu.uy/jspui/handle/20.500.12008/43989)).
+- **El Observador:** data analysis behind 19 stories (2025–2026), for example:
+  - [Mental-health hospital admissions up 30% after the pandemic](https://www.elobservador.com.uy/nacional/un-deterioro-no-tan-silencioso-las-internaciones-salud-mental-suben-30-la-pandemia-n6026391) (12 years of hospital discharge records, 4.07M rows)
+  - [The country running out of children: every neighborhood and town](https://www.elobservador.com.uy/nacional/el-pais-que-se-queda-ninos-mira-como-cambia-tu-barrio-tu-localidad-y-conoce-los-26-pueblos-pequenos-n6048586) (1996, 2011 and 2023 census microdata)
+  - [Where private-school students live in Montevideo](https://www.elobservador.com.uy/nacional/donde-viven-los-estudiantes-que-van-colegios-privados-el-mapa-mas-detallado-y-las-manzanas-montevideo-donde-casi-no-se-ven-tunicas-blancas-n6057017) (block-level census map)
+  - [Cost of living or security? What Uruguayans see as the main problem](https://www.elobservador.com.uy/nacional/para-los-uruguayos-el-costo-vida-es-su-principal-problema-pero-situan-la-seguridad-como-el-primer-problema-del-pais-segun-encuesta-el-observador-y-academicos-udelar-n6036871) (national survey with UDELAR academics)
 
-- **Architected** serverless infrastructure using AWS CDK (TypeScript), Lambda, and CloudFormation for fully automated deployments
-- **Designed** OCR-powered document ingestion pipeline with semantic chunking for legal case materials
-- **Built** vector search with Pinecone embeddings + PostgreSQL Aurora, enabling semantic queries across case files
-- **Delivered** authenticated frontend with Refine + AWS Cognito for secure legal team access
+## Tech stack
 
-`AWS CDK` `TypeScript` `Lambda` `Step Functions` `Pinecone` `PostgreSQL Aurora` `Refine` `Cognito`
+**Languages:** Python · TypeScript · SQL · JavaScript
+**Data & stats:** pandas · NumPy · SciPy · statsmodels · scikit-learn · PyMC · survey weighting · causal inference
+**Cloud & backend:** AWS (CDK, Lambda, Step Functions, Aurora, Cognito) · GitHub Actions · Vercel
+**AI:** RAG · vector search · Claude and OpenAI APIs
+**Frontend & viz:** React · Next.js · Vue · Leaflet · Chart.js · Astro
 
----
-
-### :chart_with_upwards_trend: Fundación CiGob · Data Scientist & Data Engineer (Contract)
-**2026 – Present · Remote**
-
-Political-economic monitoring for a public-governance foundation — [informe.cigob.org](https://informe.cigob.org/).
-
-- **Architected** a daily data pipeline with 40+ collectors from official statistics and central-bank sources, CI/CD on GitHub Actions and reconciliation tests
-- **Designed** composite indices benchmarked against the OECD/JRC handbook, with Monte Carlo robustness analysis published alongside each index
-- **Built** a weighted poll aggregator and the public report site (Astro, Vercel)
-
-`Python` `TypeScript` `GitHub Actions` `Astro` `Monte Carlo` `Web scraping`
-
----
-
-### :newspaper: El Observador · Data Analyst (Freelance)
-**2024 – Present · Remote**
-
-Data partner of the newsroom of Uruguay's leading news outlet.
-
-- **Delivered** 21 data projects (surveys, 2011/2023 census microdata, public health records) that fed 19 published stories crediting my analysis
-- **Unified** 12 years of hospital discharge records (4.07M rows), surfacing a 30% post-pandemic rise in mental-health admissions
-- **Built** an embeddable "build your voter" widget: survey-weighted ridge logistic regression (n = 2,802), validated against an ordinal model
-- **Processed** real-time electoral data from the Electoral Court for the 2024 election night coverage
-
-`Python` `pandas` `statsmodels` `scikit-learn` `Survey weighting` `Census microdata`
-
----
-
-### :bar_chart: Peliplat · Data Analyst
-**2025 – 2026 · Hybrid**
-
-User intelligence and growth analytics at LATAM's leading film community platform (100K+ active users).
-
-- **Designed** ETL pipeline scaling segmentation capacity from 10K to hundreds of thousands of records
-- **Segmented** 100K+ users via clustering algorithms, identifying a 4K high-retention cohort for Google Ads
-- **Built** executive dashboards with real-time visibility into conversion and retention KPIs
-
-`Python` `SQL` `ETL` `Clustering` `BigQuery` `Google Ads` `Looker Studio`
-
----
-
-### :iphone: Lufindo · Software Developer
-**2024 – 2026 · Remote**
-
-Full-stack developer at an EdFinTech startup building a gamified financial education platform for mobile and web.
-
-- **Built** cross-platform mobile app (iOS/Android/Web) with React Native, Expo SDK 54, TypeScript, Zustand, and React Query
-- **Developed** Next.js 15 admin panel with shadcn/ui + Firebase Admin SDK for managing educational content
-- **Integrated** WhatsApp educational bot powered by Claude AI via Firebase Cloud Functions v2
-
-`React Native` `Expo` `TypeScript` `Next.js` `shadcn/ui` `Firebase` `Claude AI`
-
----
-
-→ Full experience on [LinkedIn](https://www.linkedin.com/in/juan-ignacio-pintos-elso)
-
-<br/>
-
-<!-- ===== FEATURED PROJECTS ===== -->
-## :star2: Featured Projects
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <h3 align="center">Legal Doc Processing</h3>
-        <p align="center">
-          Serverless legal document platform for a US law firm. Mistral OCR ingestion pipeline, Pinecone semantic search, PostgreSQL Aurora, Refine + Cognito auth. AWS CDK infrastructure as code — fully automated deployments.
-        </p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/AWS_CDK-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS CDK"/>
-          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/>
-          <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone"/>
-        </p>
-      </td>
-      <td width="50%">
-        <h3 align="center"><a href="https://github.com/Juanpintoselso33/espana-2026-proyeccion">Live Election Projections</a></h3>
-        <p align="center">
-          Live projections for Spain 2026, US midterms 2026, Brazil 2026 and Uruguay: municipality-level ecological regression (NNLS), bootstrap with shocks and seat allocation (d'Hondt), updated from official results as they come in.
-        </p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
-          <img src="https://img.shields.io/badge/Statistics-grey?style=for-the-badge" alt="Statistics"/>
-        </p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h3 align="center"><a href="https://github.com/Juanpintoselso33/ecological-inference-uruguay-2024">Bayesian Electoral Inference</a></h3>
-        <p align="center">
-          Bayesian ecological inference of vote transfers across Uruguay's 2024 presidential elections — King's EI method with PyMC v5, 7,271 circuits, departmental stratification, sensitivity analysis, and 2019–2024 comparison.
-        </p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
-          <img src="https://img.shields.io/badge/PyMC-F7931E?style=for-the-badge" alt="PyMC"/>
-          <img src="https://img.shields.io/badge/Bayesian-grey?style=for-the-badge" alt="Bayesian"/>
-        </p>
-      </td>
-      <td width="50%">
-        <h3 align="center"><a href="https://github.com/Juanpintoselso33/uruguay-electoral-map">Uruguay Electoral Map</a></h3>
-        <p align="center">
-          Uruguay Electoral Map v2: 19 departments plus a national view, 14 elections (2014–2025) down to circuit level, list-by-list results. Own pipeline joining Electoral Court open data with official geography.
-        </p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js"/>
-          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/>
-          <img src="https://img.shields.io/badge/GeoJSON-white?style=for-the-badge" alt="GeoJSON"/>
-        </p>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-
-<!-- ===== TECH STACK ===== -->
-## :hammer_and_wrench: Tech Stack
-
-| Domain | Technologies |
-|--------|-------------|
-| **Cloud** | AWS CDK, Lambda, CloudFormation, S3, Cognito, API Gateway |
-| **Languages** | TypeScript, Python, SQL, JavaScript |
-| **Frontend** | React, Next.js, React Native, Expo, Refine |
-| **Data** | BigQuery, Pandas, NumPy, scikit-learn, Pinecone, ETL pipelines |
-| **Databases** | PostgreSQL Aurora, Firebase, SQLite |
-| **Visualization** | Looker Studio, Streamlit, Matplotlib, Seaborn |
-| **AI/NLP** | Claude API, OpenAI API, Mistral OCR, vector embeddings, RAG |
-| **DevOps** | Docker, Git, GitHub Actions |
-
-<br/>
-
-<!-- ===== GITHUB STATS ===== -->
-## :chart_with_upwards_trend: GitHub Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Juanpintoselso33&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" alt="GitHub Stats" height="180"/>
-      </td>
-      <td>
-        <img src="https://streak-stats.demolab.com?user=Juanpintoselso33&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" height="180"/>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanpintoselso33&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" height="180"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-
-<!-- ===== LETS CONNECT ===== -->
-## :handshake: Let's Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/juan-ignacio-pintos-elso">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:juanpintoselso33@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/Juanpintoselso33?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=181717" alt="GitHub Followers"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <em>:guitar: Guitar · :uruguay: Olimareño/Fernandino · :soccer: Club Nacional · :headphones: Pink Floyd · :joystick: Grand strategy games</em>
-</div>
+<sub>Guitar · Club Nacional · Pink Floyd · grand strategy games</sub>
