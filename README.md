@@ -17,8 +17,9 @@
 <!-- ===== CURRENTLY WORKING ON ===== -->
 ## :rocket: What I'm Working On
 
-- **Software Developer @ [Samu Legal Technology](https://www.samulaw.com)** — Serverless legal document platform: AWS CDK, Lambda, Pinecone vector search, PostgreSQL Aurora, Refine + Cognito
-- **Software Developer @ Lufindo** — Gamified financial education platform: React Native + Expo (iOS/Android/Web), Next.js 15 admin panel, Claude AI WhatsApp bot via Firebase Cloud Functions
+- **Software Developer @ Samu Legal Technology** — Serverless legal document platform for a US law firm: AWS CDK, Step Functions, Lambda, OCR, Pinecone vector search, PostgreSQL Aurora, Refine + Cognito
+- **Data Scientist & Data Engineer @ [Fundación CiGob](https://informe.cigob.org/)** — Daily pipeline with 40+ collectors of official data, composite indices (OECD/JRC) with Monte Carlo robustness, weighted poll aggregator
+- **Data partner @ El Observador (Uruguay)** — Surveys, census microdata and interactive widgets behind 19 published stories (2025–2026)
 - **Master's Thesis (UBA)** — Causal impact of Uruguay's SUCIVE vehicle tax coordination using DiD + Event Study across 19 departments (1990–2023)
 
 <br/>
@@ -29,21 +30,48 @@
 ---
 
 ### :cloud: Samu Legal Technology · Software Developer
-**2025 -- Present · Remote**
+**Jan 2026 – Present · Remote**
 
-Building cloud infrastructure for Joseph Ott Law (Minnesota, USA) — enabling intelligent search across legal documents previously unstructured and unsearchable.
+Building cloud infrastructure for a US law firm — enabling intelligent search across legal documents previously unstructured and unsearchable.
 
 - **Architected** serverless infrastructure using AWS CDK (TypeScript), Lambda, and CloudFormation for fully automated deployments
-- **Designed** OCR-powered document ingestion pipeline with semantic chunking (Mistral OCR) for legal case materials
-- **Built** vector search with Pinecone embeddings + PostgreSQL Aurora, enabling semantic queries across thousands of documents
+- **Designed** OCR-powered document ingestion pipeline with semantic chunking for legal case materials
+- **Built** vector search with Pinecone embeddings + PostgreSQL Aurora, enabling semantic queries across case files
 - **Delivered** authenticated frontend with Refine + AWS Cognito for secure legal team access
 
-`AWS CDK` `TypeScript` `Lambda` `CloudFormation` `Pinecone` `PostgreSQL Aurora` `Refine` `Cognito`
+`AWS CDK` `TypeScript` `Lambda` `Step Functions` `Pinecone` `PostgreSQL Aurora` `Refine` `Cognito`
+
+---
+
+### :chart_with_upwards_trend: Fundación CiGob · Data Scientist & Data Engineer (Contract)
+**2026 – Present · Remote**
+
+Political-economic monitoring for a public-governance foundation — [informe.cigob.org](https://informe.cigob.org/).
+
+- **Architected** a daily data pipeline with 40+ collectors from official statistics and central-bank sources, CI/CD on GitHub Actions and reconciliation tests
+- **Designed** composite indices benchmarked against the OECD/JRC handbook, with Monte Carlo robustness analysis published alongside each index
+- **Built** a weighted poll aggregator and the public report site (Astro, Vercel)
+
+`Python` `TypeScript` `GitHub Actions` `Astro` `Monte Carlo` `Web scraping`
+
+---
+
+### :newspaper: El Observador · Data Analyst (Freelance)
+**2024 – Present · Remote**
+
+Data partner of the newsroom of Uruguay's leading news outlet.
+
+- **Delivered** 21 data projects (surveys, 2011/2023 census microdata, public health records) that fed 19 published stories crediting my analysis
+- **Unified** 12 years of hospital discharge records (4.07M rows), surfacing a 30% post-pandemic rise in mental-health admissions
+- **Built** an embeddable "build your voter" widget: survey-weighted ridge logistic regression (n = 2,802), validated against an ordinal model
+- **Processed** real-time electoral data from the Electoral Court for the 2024 election night coverage
+
+`Python` `pandas` `statsmodels` `scikit-learn` `Survey weighting` `Census microdata`
 
 ---
 
 ### :bar_chart: Peliplat · Data Analyst
-**2025 · Remote**
+**2025 – 2026 · Hybrid**
 
 User intelligence and growth analytics at LATAM's leading film community platform (100K+ active users).
 
@@ -56,32 +84,19 @@ User intelligence and growth analytics at LATAM's leading film community platfor
 ---
 
 ### :iphone: Lufindo · Software Developer
-**2024 · Remote**
+**2024 – 2026 · Remote**
 
 Full-stack developer at an EdFinTech startup building a gamified financial education platform for mobile and web.
 
-- **Built** cross-platform mobile app (iOS/Android/Web) with React Native, Expo SDK 54, TypeScript, Zustand, and React Query — ~95% feature completion
+- **Built** cross-platform mobile app (iOS/Android/Web) with React Native, Expo SDK 54, TypeScript, Zustand, and React Query
 - **Developed** Next.js 15 admin panel with shadcn/ui + Firebase Admin SDK for managing educational content
-- **Integrated** WhatsApp educational bot powered by Claude AI via Firebase Cloud Functions v2, supporting quizzes, rankings, and AI responses
+- **Integrated** WhatsApp educational bot powered by Claude AI via Firebase Cloud Functions v2
 
 `React Native` `Expo` `TypeScript` `Next.js` `shadcn/ui` `Firebase` `Claude AI`
 
 ---
 
-### :newspaper: El Observador · Data Analyst
-**2024 · Freelance**
-
-Real-time electoral data processing for Uruguay's leading news outlet during the 2024 national elections.
-
-- **Processed** electoral datasets in real-time using Python, JSON processing, and web scraping
-- **Automated** data ingestion from Uruguay's Electoral Court API for live results tracking
-- **Built** voting trend visualizations for live TV and digital news coverage
-
-`Python` `Web Scraping` `REST APIs` `Data Visualization`
-
----
-
-→ Full experience on [LinkedIn](https://linkedin.com/in/juanpintoselso)
+→ Full experience on [LinkedIn](https://www.linkedin.com/in/juan-ignacio-pintos-elso)
 
 <br/>
 
@@ -103,14 +118,14 @@ Real-time electoral data processing for Uruguay's leading news outlet during the
         </p>
       </td>
       <td width="50%">
-        <h3 align="center">Lufindo — EdFinTech Platform</h3>
+        <h3 align="center"><a href="https://github.com/Juanpintoselso33/espana-2026-proyeccion">Live Election Projections</a></h3>
         <p align="center">
-          Gamified financial education monorepo: React Native + Expo app (iOS/Android/Web), Next.js 15 admin panel with shadcn/ui, and a Claude AI WhatsApp bot with quizzes, rankings &amp; AI responses via Firebase Cloud Functions v2.
+          Live projections for Spain 2026, US midterms 2026, Brazil 2026 and Uruguay: municipality-level ecological regression (NNLS), bootstrap with shocks and seat allocation (d'Hondt), updated from official results as they come in.
         </p>
         <p align="center">
-          <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native"/>
-          <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"/>
-          <img src="https://img.shields.io/badge/Claude_AI-6E57F7?style=for-the-badge" alt="Claude AI"/>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
+          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
+          <img src="https://img.shields.io/badge/Statistics-grey?style=for-the-badge" alt="Statistics"/>
         </p>
       </td>
     </tr>
@@ -129,7 +144,7 @@ Real-time electoral data processing for Uruguay's leading news outlet during the
       <td width="50%">
         <h3 align="center"><a href="https://github.com/Juanpintoselso33/uruguay-electoral-map">Uruguay Electoral Map</a></h3>
         <p align="center">
-          Interactive Vue.js map visualizing 2024 internal election results across Montevideo at neighborhood level. Official Electoral Court data, color-coded districts, filtering by political list.
+          Uruguay Electoral Map v2: 19 departments plus a national view, 14 elections (2014–2025) down to circuit level, list-by-list results. Own pipeline joining Electoral Court open data with official geography.
         </p>
         <p align="center">
           <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js"/>
@@ -186,7 +201,7 @@ Real-time electoral data processing for Uruguay's leading news outlet during the
 ## :handshake: Let's Connect
 
 <div align="center">
-  <a href="https://linkedin.com/in/juanpintoselso">
+  <a href="https://www.linkedin.com/in/juan-ignacio-pintos-elso">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
