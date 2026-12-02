@@ -65,10 +65,10 @@ Models that run on election night and update as official results come in.
 
 ## Tech stack
 
-**Languages:** Python · TypeScript · SQL · JavaScript
-**Data & stats:** pandas · NumPy · SciPy · statsmodels · scikit-learn · PyMC · survey weighting · causal inference
-**Cloud & backend:** AWS (CDK, Lambda, Step Functions, Aurora, Cognito) · GitHub Actions · Vercel
-**AI:** RAG · vector search · Claude and OpenAI APIs
-**Frontend & viz:** React · Next.js · Vue · Leaflet · Chart.js · Astro
+- **Languages:** Python · TypeScript · SQL · JavaScript
+- **Data & stats:** pandas · NumPy · SciPy · statsmodels · scikit-learn · PyMC · survey weighting · causal inference
+- **Cloud & backend:** AWS (CDK, Lambda, Step Functions, Aurora, Cognito) · GitHub Actions · Vercel
+- **AI:** RAG · vector search · Claude and OpenAI APIs
+- **Frontend & viz:** React · Next.js · Vue · Leaflet · Chart.js · Astro
 
 <sub>Guitar · Club Nacional · Pink Floyd · grand strategy games</sub>
